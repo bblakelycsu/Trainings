@@ -170,12 +170,16 @@
   <div class="header-badge">Chicago State University &bull; CTLI</div>
   <h1>Simple Syllabus</h1>
   <p>Faculty guide for creating, editing, and publishing your course syllabus in Brightspace using Simple Syllabus.</p>
-  <span class="last-updated">Last Updated: October 22, 2026</span>
+  <span class="last-updated">Last Updated: December 13, 2026</span>
 
   <nav class="tab-nav" aria-label="Page sections">
     <button class="tab-btn" id="tab-setup" role="tab" aria-selected="true" aria-controls="panel-setup">
       <svg aria-hidden="true" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" viewBox="0 0 24 24"><path d="M11 4H4a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2v-7"/><path d="M18.5 2.5a2.121 2.121 0 0 1 3 3L12 15l-4 1 1-4 9.5-9.5z"/></svg>
       Setting Up Your Syllabus
+    </button>
+    <button class="tab-btn" id="tab-tables" role="tab" aria-selected="false" aria-controls="panel-tables">
+      <svg aria-hidden="true" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" viewBox="0 0 24 24"><rect x="3" y="3" width="18" height="18" rx="2"/><line x1="3" y1="9" x2="21" y2="9"/><line x1="3" y1="15" x2="21" y2="15"/><line x1="12" y1="3" x2="12" y2="21"/></svg>
+      Tables
     </button>
     <button class="tab-btn" id="tab-support" role="tab" aria-selected="false" aria-controls="panel-support">
       <svg aria-hidden="true" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" viewBox="0 0 24 24"><circle cx="12" cy="12" r="10"/><path d="M9.09 9a3 3 0 0 1 5.83 1c0 2-3 3-3 3"/><line x1="12" y1="17" x2="12.01" y2="17"/></svg>
@@ -278,7 +282,7 @@
         <li><strong>Materials components:</strong> Click the pencil icon, complete the fields, and click <strong>Save</strong>. Repeat for each material. <strong>Follett is the default:</strong> when you add a book, it is linked to Follett for your course. You can add other materials too, including with the Google book search. Drag and drop to reorder.</li>
         <li><strong>Schedule components:</strong> Click <strong>+ Add new item</strong> to add a row, then click into a cell to type. Highlighted cells are required. Column headers come from the template.</li>
       </ul>
-      <p><strong>Formatting tips:</strong> For best results, <strong>type new content</strong> rather than pasting. Use the built-in editor to set font, size, color, style, and spacing. If you copy from Word, you don't need to change your Word file: copy only the section you need and <strong>paste as plain text</strong> with <strong>Ctrl + Shift + V</strong> (Windows) or <strong>Command + Option + Shift + V</strong> (Mac) in most browsers. Then rebuild bullets and tables with the editor. Build tables with the table tool; do not insert a screenshot of a table.</p>
+      <p><strong>Formatting tips:</strong> For best results, <strong>type new content</strong> rather than pasting. Use the built-in editor to set font, size, color, style, and spacing. If you copy from Word, you don't need to change your Word file: copy only the section you need and <strong>paste as plain text</strong> with <strong>Ctrl + Shift + V</strong> (Windows) or <strong>Command + Option + Shift + V</strong> (Mac) in most browsers. Then rebuild bullets and tables with the editor. Build tables with the table tool; do not insert a screenshot of a table. See the <a href="#panel-tables" onclick="document.getElementById('tab-tables').click(); return false;">Tables</a> tab for step-by-step table guidance.</p>
       <p><strong>Good to know:</strong> When you edit a component that has template content, your edits replace that content in your syllabus, and it no longer updates from the template. The <strong>Reset</strong> button returns a component to its template content; resetting removes your edits in that component only. Need help resetting? Email <a href="mailto:elearning@csu.edu">elearning@csu.edu</a>.</p>
     </div>
 
@@ -543,6 +547,88 @@
     </aside>
 
     </div><!-- end .setup-layout -->
+  </div>
+
+  <!-- ==================== TABLES TAB ==================== -->
+  <div class="tab-panel" id="panel-tables" role="tabpanel" aria-labelledby="tab-tables">
+
+    <section class="section">
+      <div class="section-header">
+        <div class="section-icon">
+          <svg aria-hidden="true" width="20" height="20" fill="none" stroke="#fff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" viewBox="0 0 24 24"><rect x="3" y="3" width="18" height="18" rx="2"/><line x1="3" y1="9" x2="21" y2="9"/><line x1="3" y1="15" x2="21" y2="15"/><line x1="12" y1="3" x2="12" y2="21"/></svg>
+        </div>
+        <h2>Building Tables in Simple Syllabus</h2>
+      </div>
+
+      <div class="guide-topic" style="background: #f0f7ff; border-color: var(--csu-navy);">
+        <h3>Why tables matter</h3>
+        <p>Tables that are pasted from Word or Google Docs bring hidden formatting with them. They often end up with two header rows, uneven fonts, or extra numbering, and screen readers cannot read them correctly. These are some of the most common reasons a syllabus is sent back during review. Building the table in the Simple Syllabus editor takes a few minutes and keeps your syllabus accessible for every student.</p>
+      </div>
+
+      <div class="guide-topic" id="tables-do-dont" style="border-color: var(--orange); border-width: 2px;">
+        <h3 style="color: #b45309;">Do and Don't</h3>
+        <ul>
+          <li><strong>Do</strong> recreate your table with the table tool in the editor.</li>
+          <li><strong>Don't</strong> copy and paste a table from Word, Google Docs, a PDF, or another website.</li>
+          <li><strong>Don't</strong> insert a screenshot or image of a table.</li>
+          <li><strong>Do</strong> clear the formatting when you paste text into a cell (see step 3 below).</li>
+          <li><strong>Do</strong> use Helvetica, 11 or 12 pt, so your table matches the rest of your syllabus.</li>
+          <li><strong>Do</strong> keep exactly one header row. Remove any duplicate header row.</li>
+          <li><strong>Don't</strong> leave an empty template table in your syllabus. Fill it in or delete it.</li>
+          <li><strong>Don't</strong> use a table to build your weekly schedule. Use the <strong>Calendar/Schedule</strong> component with <strong>+ Add new item</strong> instead.</li>
+        </ul>
+      </div>
+
+      <div class="guide-topic" id="tables-steps">
+        <h3>Step by step</h3>
+        <ol>
+          <li><strong>Insert the table.</strong> Click in the component where the table belongs, then click the <strong>Insert Table</strong> icon in the editor toolbar. Drag across the grid to choose the number of rows and columns. You can add more rows later.</li>
+          <li><strong>Add one header row.</strong> Click any cell to show the table editing tools, then click the <strong>Table Header</strong> icon. This adds a new, shaded header row at the top of the table. Type your column headings (for example, Assignment, Points, Percentage) in that header row.</li>
+          <li><strong>Type or paste your content.</strong> Type directly into each cell. If you paste text, paste as plain text with <strong>Ctrl + Shift + V</strong> (Windows) or <strong>Command + Option + Shift + V</strong> (Mac) in most browsers, or select the text and use the editor's clear formatting option. Then set the font to Helvetica, 11 or 12 pt.</li>
+          <li><strong>Remove any duplicate header row.</strong> If your first row already had headings typed in it before you added the header row, you now have the headings twice. Click a cell in the extra row, open the row tools, and choose <strong>Delete row</strong>. Your table should have only one row of headings, and it should be the shaded header row.</li>
+          <li><strong>Add or remove rows and columns.</strong> Click a cell and use the row and column tools to insert or delete rows and columns. Delete any empty rows or columns at the end.</li>
+          <li><strong>Run the accessibility check.</strong> The accessibility check is required before you can submit. Fix any table issues it lists.</li>
+        </ol>
+      </div>
+
+      <div class="guide-topic" id="tables-accessible" style="border-color: var(--csu-green); border-width: 2px;">
+        <h3>Keep tables accessible</h3>
+        <ul>
+          <li>Keep tables simple. Avoid merging or splitting cells when you can, because merged cells are hard for screen readers to follow.</li>
+          <li>Use tables only for information that has rows and columns, such as a grading scale or a list of graded items with points. Don't use a table to arrange text on the page.</li>
+          <li>Don't rely on color or shading alone to show meaning. Write it out, for example "Exam week" or "Required."</li>
+          <li>Don't put the same table in more than one component. For example, list graded items and points in <strong>Evaluation Criteria for Course</strong> and keep the Calendar/Schedule to readings and assignments.</li>
+        </ul>
+      </div>
+
+      <div class="guide-topic">
+        <h3>Example: graded items</h3>
+        <p>A simple, accessible table has one header row and one row per item:</p>
+        <table class="ss-table">
+          <caption>Example evaluation criteria table</caption>
+          <thead><tr><th scope="col">Assignment</th><th scope="col">Points</th><th scope="col">Percentage of final grade</th></tr></thead>
+          <tbody>
+            <tr><td>Discussion posts</td><td>100</td><td>20%</td></tr>
+            <tr><td>Quizzes</td><td>100</td><td>20%</td></tr>
+            <tr><td>Midterm exam</td><td>150</td><td>30%</td></tr>
+            <tr><td>Final project</td><td>150</td><td>30%</td></tr>
+          </tbody>
+        </table>
+      </div>
+
+      <div class="guide-topic" style="background: #f0f7ff; border-color: var(--csu-navy);">
+        <h3>Quick checklist before you submit</h3>
+        <ul>
+          <li>The table was built in the Simple Syllabus editor, not pasted or added as an image.</li>
+          <li>There is exactly one header row.</li>
+          <li>The font is Helvetica, 11 or 12 pt.</li>
+          <li>There are no empty rows, columns, or leftover template tables.</li>
+          <li>The same table does not appear in two components.</li>
+          <li>The accessibility check passes.</li>
+        </ul>
+        <p>Need help with a table? Email <a href="mailto:elearning@csu.edu">elearning@csu.edu</a>. For editor problems, contact Simple Syllabus support at <a href="mailto:help@simplesyllabus.com">help@simplesyllabus.com</a>.</p>
+      </div>
+    </section>
   </div>
 
   <!-- ==================== SUPPORT TAB ==================== -->
