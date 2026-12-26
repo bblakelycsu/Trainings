@@ -1,0 +1,120 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>CSU Brightspace Course Templates: Examples</title>
+<style>
+  * { margin: 0; padding: 0; box-sizing: border-box; }
+  :root { --csu-green: #0d5540; --csu-navy: #17375f; --csu-accent: #4a8a2a; --gray-50: #f9fafb; --gray-200: #e5e7eb; --gray-600: #4b5563; --gray-800: #1f2937; --radius: 10px; }
+  body { font-family: 'Segoe UI', Arial, Calibri, sans-serif; background: var(--gray-50); color: var(--gray-800); line-height: 1.6; }
+  .skip-link { position: absolute; top: -100%; left: 1rem; background: var(--csu-navy); color: #fff; padding: .75rem 1.25rem; z-index: 1000; font-weight: 600; text-decoration: none; }
+  .skip-link:focus { top: 0; }
+  *:focus-visible { outline: 3px solid var(--csu-accent); outline-offset: 2px; }
+  header { background: linear-gradient(135deg, var(--csu-green) 0%, var(--csu-navy) 100%); color: #fff; padding: 2.5rem 1.5rem; text-align: center; }
+  header p.badge { display: inline-block; background: rgba(255,255,255,.15); border-radius: 20px; padding: .3rem 1rem; font-size: .85rem; margin-bottom: .75rem; }
+  header h1 { font-size: 2rem; line-height: 1.25; }
+  header p.sub { max-width: 46rem; margin: .75rem auto 0; opacity: .95; }
+  main { max-width: 64rem; margin: 0 auto; padding: 2rem 1.25rem 3rem; }
+  .intro { background: #fff; border: 1px solid var(--gray-200); border-radius: var(--radius); padding: 1.25rem 1.5rem; margin-bottom: 1.5rem; }
+  .intro ul { margin: .5rem 0 0 1.25rem; }
+  [role="tablist"] { display: flex; gap: .5rem; flex-wrap: wrap; border-bottom: 3px solid var(--csu-green); }
+  [role="tab"] { font: inherit; font-weight: 700; font-size: 1.05rem; padding: .75rem 1.25rem; border: 2px solid var(--csu-green); border-bottom: none; border-radius: var(--radius) var(--radius) 0 0; background: #fff; color: var(--csu-green); cursor: pointer; }
+  [role="tab"][aria-selected="true"] { background: var(--csu-green); color: #fff; }
+  [role="tab"].plain[aria-selected="true"] { background: #000; border-color: #000; color: #fff; }
+  [role="tab"].plain { color: #000; border-color: #000; }
+  .panel { background: #fff; border: 1px solid var(--gray-200); border-top: none; border-radius: 0 0 var(--radius) var(--radius); padding: 1.5rem; }
+  .panel h2 { font-size: 1.4rem; color: var(--csu-navy); margin-bottom: .5rem; }
+  .pages { display: flex; flex-wrap: wrap; gap: .5rem; margin: 1rem 0; }
+  .pages button { font: inherit; padding: .5rem 1rem; border-radius: 999px; border: 2px solid var(--csu-navy); background: #fff; color: var(--csu-navy); cursor: pointer; font-weight: 600; }
+  .pages button[aria-pressed="true"] { background: var(--csu-navy); color: #fff; }
+  .shot { border: 1px solid var(--gray-200); border-radius: 6px; overflow: hidden; box-shadow: 0 2px 10px rgba(0,0,0,.08); }
+  .shot img { display: block; width: 100%; height: auto; }
+  .caption { color: var(--gray-600); font-size: .95rem; margin-top: .5rem; }
+  footer { text-align: center; color: var(--gray-600); font-size: .9rem; padding: 1.5rem; }
+  footer a { color: var(--csu-green); }
+</style>
+</head>
+<body>
+<a class="skip-link" href="#main">Skip to main content</a>
+<header>
+  <p class="badge">Center for Teaching, Learning and Innovation</p>
+  <h1>CSU Brightspace Course Templates</h1>
+  <p class="sub">See how a course looks in each template style before you choose. Both styles have the same pages, modules, and layout. Only the look is different.</p>
+</header>
+<main id="main">
+  <div class="intro">
+    <p><strong>Choose the style that fits your course:</strong></p>
+    <ul>
+      <li><strong>CSU Color:</strong> CSU banner at the top of every page, CSU green and navy headings, and colored buttons and boxes.</li>
+      <li><strong>CSU Plain:</strong> black and white with the CSU logo at the top. Simple, clean, and easy to print.</li>
+    </ul>
+    <p style="margin-top:.5rem">Examples show the template before an instructor adds course content. Text in [brackets] is replaced with your own.</p>
+  </div>
+
+  <div role="tablist" aria-label="Template style">
+    <button role="tab" id="tab-color" aria-controls="panel-color" aria-selected="true">CSU Color</button>
+    <button role="tab" id="tab-plain" class="plain" aria-controls="panel-plain" aria-selected="false" tabindex="-1">CSU Plain (Black and White)</button>
+  </div>
+
+  <section class="panel" id="panel-color" role="tabpanel" aria-labelledby="tab-color" data-style="color">
+    <h2>CSU Color</h2>
+    <p>Choose an example page:</p>
+    <div class="pages" role="group" aria-label="Example pages, CSU Color"></div>
+    <div class="shot"><img alt="" loading="lazy"></div>
+    <p class="caption" aria-live="polite"></p>
+  </section>
+
+  <section class="panel" id="panel-plain" role="tabpanel" aria-labelledby="tab-plain" data-style="plain" hidden>
+    <h2>CSU Plain (Black and White)</h2>
+    <p>Choose an example page:</p>
+    <div class="pages" role="group" aria-label="Example pages, CSU Plain"></div>
+    <div class="shot"><img alt="" loading="lazy"></div>
+    <p class="caption" aria-live="polite"></p>
+  </section>
+</main>
+<footer>Questions? Email <a href="mailto:elearning@csu.edu">elearning@csu.edu</a>. Chicago State University, Center for Teaching, Learning and Innovation.</footer>
+<script>
+  var PAGES = [
+    { id: "welcome", name: "Welcome and Course Tour", text: "The first page students see: a welcome, how the course meets, and a tour of the course." },
+    { id: "overview", name: "Week Overview", text: "Each week starts here: objectives, readings, what happens in class and online, and what is due." },
+    { id: "lesson", name: "Week Lesson", text: "The week's teaching: key concepts, lecture video, readings, and a check for understanding." },
+    { id: "schedule", name: "Course Schedule", text: "The full term at a glance: dates, topics, readings, and due dates for every week." }
+  ];
+  var STYLE_NAME = { color: "CSU Color", plain: "CSU Plain" };
+  document.querySelectorAll('[role="tabpanel"]').forEach(function (panel) {
+    var style = panel.dataset.style, group = panel.querySelector(".pages"), img = panel.querySelector("img"), cap = panel.querySelector(".caption");
+    function show(p) {
+      img.src = "csutemplates/" + style + "-" + p.id + ".png";
+      img.alt = "Example " + p.name + " page in the " + STYLE_NAME[style] + " template. " + p.text;
+      cap.textContent = p.name + ": " + p.text;
+      group.querySelectorAll("button").forEach(function (b) { b.setAttribute("aria-pressed", b.dataset.id === p.id ? "true" : "false"); });
+    }
+    PAGES.forEach(function (p) {
+      var b = document.createElement("button");
+      b.type = "button"; b.textContent = p.name; b.dataset.id = p.id;
+      b.addEventListener("click", function () { show(p); });
+      group.appendChild(b);
+    });
+    show(PAGES[0]);
+  });
+  var tabs = Array.prototype.slice.call(document.querySelectorAll('[role="tab"]'));
+  function select(t) {
+    tabs.forEach(function (x) {
+      var on = x === t;
+      x.setAttribute("aria-selected", on); x.tabIndex = on ? 0 : -1;
+      document.getElementById(x.getAttribute("aria-controls")).hidden = !on;
+    });
+    t.focus();
+  }
+  tabs.forEach(function (t, i) {
+    t.addEventListener("click", function () { select(t); });
+    t.addEventListener("keydown", function (e) {
+      if (e.key === "ArrowRight") select(tabs[(i + 1) % tabs.length]);
+      if (e.key === "ArrowLeft") select(tabs[(i - 1 + tabs.length) % tabs.length]);
+    });
+  });
+  if (location.hash === "#plain") select(document.getElementById("tab-plain"));
+</script>
+</body>
+</html>
