@@ -1,0 +1,201 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>CSU Brightspace Role Guide</title>
+<meta name="claude:search" content="A guide to the Brightspace roles people can request at Chicago State University. Each role has a short paragraph on what it can and cannot do at the course or organization level, with the permissions behind it. Green and navy header, jump links by role.">
+<style>
+  * { margin: 0; padding: 0; box-sizing: border-box; }
+  :root { color-scheme: light; --csu-green: #0d5540; --csu-navy: #17375f; --csu-accent: #4a8a2a; --gray-50: #f9fafb; --gray-200: #e5e7eb; --gray-600: #4b5563; --gray-800: #1f2937; --radius: 10px; }
+  html { scroll-padding-top: 1rem; }
+  body { font-family: 'Segoe UI', Arial, Calibri, sans-serif; background: var(--gray-50); color: var(--gray-800); line-height: 1.6; }
+  a { color: var(--csu-green); }
+  .skip-link { position: absolute; top: -100%; left: 1rem; background: var(--csu-navy); color: #fff; padding: .75rem 1.25rem; z-index: 1000; font-weight: 600; text-decoration: none; }
+  .skip-link:focus { top: 0; }
+  *:focus-visible { outline: 3px solid var(--csu-accent); outline-offset: 2px; }
+  .sr { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); white-space: nowrap; }
+  header { background: linear-gradient(135deg, var(--csu-green) 0%, var(--csu-navy) 100%); color: #fff; padding: 2.5rem 1.5rem; text-align: center; }
+  header p.badge { display: inline-block; background: rgba(255,255,255,.15); border-radius: 20px; padding: .3rem 1rem; font-size: .85rem; margin-bottom: .75rem; }
+  header h1 { font-size: 2rem; line-height: 1.25; }
+  header p.sub { max-width: 46rem; margin: .75rem auto 0; }
+  main { max-width: 64rem; margin: 0 auto; padding: 2rem 1.25rem 3rem; }
+  .intro, article { background: #fff; border: 1px solid var(--gray-200); border-radius: var(--radius); padding: 1.25rem 1.5rem; }
+  .intro dl { display: grid; grid-template-columns: max-content minmax(0,1fr); gap: .35rem 1rem; }
+  .intro dt { font-weight: 700; }
+  nav { display: grid; grid-template-columns: repeat(auto-fit, minmax(15rem, 1fr)); gap: 1.5rem; margin: 1.75rem 0 .5rem; }
+  nav h3 { font-size: 1rem; line-height: 1.35; color: var(--csu-navy); margin-bottom: .35rem; }
+  nav ul { list-style: none; }
+  nav li a { display: inline-block; padding: .3rem 0; }
+  section h2 { font-size: 1.5rem; line-height: 1.3; color: var(--csu-navy); margin-top: 2.5rem; }
+  .lead { max-width: 46rem; margin: .25rem 0 1rem; }
+  article { margin-bottom: 1rem; }
+  article h3 { font-size: 1.2rem; color: var(--csu-green); }
+  article > p { max-width: 48rem; }
+  .level { font-weight: 600; font-size: .95rem; color: var(--gray-600); margin-bottom: .5rem; }
+  details { margin-top: .75rem; font-size: .92rem; }
+  summary { cursor: pointer; color: var(--csu-navy); font-weight: 600; padding: .5rem 0; }
+  .ev { display: grid; grid-template-columns: repeat(auto-fit, minmax(16rem, 1fr)); gap: 1rem 2rem; margin-top: .5rem; }
+  .ev ul { margin-left: 1.1rem; }
+  .ev span { color: var(--gray-600); }
+  footer { text-align: center; color: var(--gray-600); font-size: .9rem; padding: 1.5rem; }
+  @media (max-width: 480px) { .intro dl { grid-template-columns: minmax(0,1fr); } .intro dd { margin-bottom: .5rem; } }
+  @media print { header { background: none; color: #000; } nav, details { display: none; } article { break-inside: avoid; } }
+</style>
+</head>
+<body>
+<a class="skip-link" href="#main">Skip to main content</a>
+<header>
+  <p class="badge">Center for Teaching, Learning and Innovation</p>
+  <h1>CSU Brightspace Role Guide</h1>
+  <p class="sub">What each role is able to do, and what it cannot do. Request the role with the least access that still lets you do your work.</p>
+</header>
+<main id="main">
+  <div class="intro">
+    <dl>
+      <dt>Course level</dt><dd>What the role can do inside a course.</dd>
+      <dt>Organization level</dt><dd>What the role can do across CSU’s whole Brightspace site, such as user accounts, settings, and site-wide announcements.</dd>
+    </dl>
+    <p style="margin-top:.75rem">Administrator and IT roles are not described on this page. Email <a href="mailto:elearning@csu.edu">elearning@csu.edu</a> with questions about them.</p>
+  </div>
+  <nav aria-label="Roles">
+<div><h3>Roles that apply across Brightspace</h3><ul><li><a href="#designer">Designer</a></li><li><a href="#advisor">Advisor</a></li></ul></div>
+<div><h3>Teaching, leadership, and review roles</h3><ul><li><a href="#assisting-instructor">Assisting Instructor</a></li><li><a href="#chair">Chair</a></li><li><a href="#dean">Dean</a></li><li><a href="#assessment-reviewer">Assessment Reviewer</a></li><li><a href="#course-reviewer">Course Reviewer</a></li></ul></div>
+<div><h3>Student and support roles</h3><ul><li><a href="#incomplete-student">Incomplete Student</a></li><li><a href="#notetaker">Notetaker</a></li><li><a href="#embedded-tutor">Embedded Tutor</a></li><li><a href="#observing-learners">Observing Learners</a></li><li><a href="#learning-assistant">Learning Assistant</a></li><li><a href="#supplemental-instruction-tutor">Supplemental Instruction Tutor</a></li><li><a href="#student-worker">Student Worker</a></li><li><a href="#read-only">Read Only</a></li></ul></div>
+  </nav>
+<section aria-labelledby="roles-that-apply-across-brightspace">
+<h2 id="roles-that-apply-across-brightspace">Roles that apply across Brightspace</h2>
+<p class="lead">These roles are cascading. When one is assigned at the organization level, it also applies in the courses below it.</p>
+<article id="designer">
+<h3>Designer</h3>
+<p class="level">Every course, with very little at the organization level</p>
+<p>In courses, a Designer can build and edit content, assignments, quizzes, discussions, rubrics, competencies, and announcements, and can choose the course homepage. The role can also see the classlist and student work, give feedback, and enter grades. A Designer cannot enroll people, set student accommodations, or change a course name or dates. At the organization level, a Designer cannot manage user accounts, create courses, or change system settings.</p>
+<details><summary>Permissions behind this summary<span class="sr"> for Designer</span></summary>
+<p>From the Designer permission export of June 24, 2026, plus changes logged since. Names are as they appear in Brightspace.</p>
+<div class="ev"><div><h4>Turned on</h4><ul><li>Content: Create and edit modules and topics <span>(course)</span></li><li>Assignments: Add/Edit folders <span>(course)</span></li><li>Quizzes: Create quizzes <span>(course)</span></li><li>Discussions: Add Forums And Topics <span>(course)</span></li><li>Rubrics: Create And Edit Rubrics <span>(course)</span></li><li>Competencies: Create New Competencies <span>(course)</span></li><li>Announcements: Add News <span>(course)</span></li><li>Homepages: Set Homepages <span>(course)</span></li><li>Classlist: Allows the user to view the Classlist tool <span>(course)</span></li><li>Assignments: View submitted files <span>(course)</span></li><li>Assignments: Give Feedback <span>(course)</span></li><li>Grades: Modify grades <span>(course)</span></li></ul></div><div><h4>Turned off</h4><ul><li>Users: Enroll &#x27;Learner&#x27; <span>(course)</span></li><li>Accommodations: Add/Edit Accommodations <span>(course)</span></li><li>Manage Courses: Change Offering Name <span>(course)</span></li><li>Manage Courses: Change Start / End Dates <span>(course)</span></li><li>Users: See the user management tool <span>(organization)</span></li><li>Manage Courses: Create course offerings and templates <span>(organization)</span></li><li>Security: Manage roles <span>(organization)</span></li></ul></div></div></details>
+</article>
+<article id="advisor">
+<h3>Advisor</h3>
+<p class="level">Every course, plus the engagement dashboard at the organization level</p>
+<p>In courses, an Advisor can see the classlist, when students last visited, student progress and engagement, and rubrics. The role can open the Grades tool, read discussions, and send email. An Advisor cannot open course content or student submissions, post in discussions, or change grades. At the organization level, an Advisor can see the engagement dashboard but cannot manage user accounts or courses.</p>
+<details><summary>Permissions behind this summary<span class="sr"> for Advisor</span></summary>
+<p>From the Advisor permission export of June 24, 2026, plus changes logged since. Names are as they appear in Brightspace.</p>
+<div class="ev"><div><h4>Turned on</h4><ul><li>Classlist: Allows the user to view the Classlist tool <span>(course)</span></li><li>Classlist: Allows the user to view last accessed <span>(course)</span></li><li>Class Progress: See user progress for all users <span>(course)</span></li><li>Insights: See Class Engagement <span>(course)</span></li><li>Rubrics: See Rubrics <span>(course)</span></li><li>Grades: See the grades tool <span>(course)</span></li><li>Discussions: Access to Discussions <span>(course)</span></li><li>Email: Access email <span>(course)</span></li><li>Insights: See Engagement Dashboard <span>(organization)</span></li></ul></div><div><h4>Turned off</h4><ul><li>Content: View course content <span>(course)</span></li><li>Assignments: View submitted files <span>(course)</span></li><li>Discussions: Compose New Message Threads <span>(course)</span></li><li>Grades: Modify grades <span>(course)</span></li><li>Users: See the user management tool <span>(organization)</span></li><li>Manage Courses: Create course offerings and templates <span>(organization)</span></li></ul></div></div></details>
+</article>
+</section>
+<section aria-labelledby="teaching">
+<h2 id="teaching">Teaching, leadership, and review roles</h2>
+<p class="lead">These roles do their work inside courses.</p>
+<article id="assisting-instructor">
+<h3>Assisting Instructor</h3>
+<p class="level">Course level</p>
+<p>An Assisting Instructor can do most of what an instructor does in a course: build content, create and grade assignments and quizzes, lead discussions, enter and release final grades, post announcements, manage groups, and set accommodations. The role can also change course start and end dates. It cannot change the course name, enroll people, or send email to outside addresses. It has no control over user accounts or system settings at the organization level.</p>
+<details><summary>Permissions behind this summary<span class="sr"> for Assisting Instructor</span></summary>
+<p>From the Assisting Instructor permission export of June 24, 2026, plus changes logged since. Names are as they appear in Brightspace.</p>
+<div class="ev"><div><h4>Turned on</h4><ul><li>Content: Create and edit modules and topics <span>(course)</span></li><li>Assignments: Add/Edit folders <span>(course)</span></li><li>Assignments: Give Feedback <span>(course)</span></li><li>Quizzes: Create quizzes <span>(course)</span></li><li>Quizzes: Grade quiz attempts <span>(course)</span></li><li>Discussions: Add Forums And Topics <span>(course)</span></li><li>Discussions: Assess Topics <span>(course)</span></li><li>Grades: Modify grades <span>(course)</span></li><li>Grades: Release final grades <span>(course)</span></li><li>Announcements: Add News <span>(course)</span></li><li>Groups and Sections Management: Manage Groups <span>(course)</span></li><li>Classlist: Allows the user to view the Classlist tool <span>(course)</span></li><li>Class Progress: See user progress for all users <span>(course)</span></li><li>Accommodations: Add/Edit Accommodations <span>(course)</span></li><li>Manage Courses: Change Start / End Dates <span>(course)</span></li></ul></div><div><h4>Turned off</h4><ul><li>Manage Courses: Change Offering Name <span>(course)</span></li><li>Users: Enroll &#x27;Learner&#x27; <span>(course)</span></li><li>Email: Send emails to external email addresses <span>(course)</span></li><li>Users: See the user management tool <span>(organization)</span></li><li>Security: Manage roles <span>(organization)</span></li></ul></div></div></details>
+</article>
+<article id="chair">
+<h3>Chair</h3>
+<p class="level">Course level, plus Analytics Builder at the organization level</p>
+<p>A Chair can step in to help in a course: build content, create and grade assignments and quizzes, lead discussions, enter and release final grades, post announcements, manage groups, and set accommodations. A Chair can also see student progress and engagement. The role cannot enroll people or change course names or dates. At the organization level, a Chair can use Analytics Builder but cannot manage user accounts, courses, or system settings.</p>
+<details><summary>Permissions behind this summary<span class="sr"> for Chair</span></summary>
+<p>From the Chair permission export of December 17, 2026, plus changes logged since. Names are as they appear in Brightspace.</p>
+<div class="ev"><div><h4>Turned on</h4><ul><li>Content: Create and edit modules and topics <span>(course)</span></li><li>Assignments: Add/Edit folders <span>(course)</span></li><li>Assignments: Give Feedback <span>(course)</span></li><li>Quizzes: Create quizzes <span>(course)</span></li><li>Quizzes: Grade quiz attempts <span>(course)</span></li><li>Discussions: Add Forums And Topics <span>(course)</span></li><li>Discussions: Assess Topics <span>(course)</span></li><li>Grades: Modify grades <span>(course)</span></li><li>Grades: Release final grades <span>(course)</span></li><li>Announcements: Add News <span>(course)</span></li><li>Groups and Sections Management: Manage Groups <span>(course)</span></li><li>Classlist: Allows the user to view the Classlist tool <span>(course)</span></li><li>Class Progress: See user progress for all users <span>(course)</span></li><li>Accommodations: Add/Edit Accommodations <span>(course)</span></li><li>Insights: See Class Engagement <span>(course)</span></li><li>Analytics Builder: Can Use Analytics Builder <span>(organization)</span></li></ul></div><div><h4>Turned off</h4><ul><li>Users: Enroll &#x27;Learner&#x27; <span>(course)</span></li><li>Manage Courses: Change Offering Name <span>(course)</span></li><li>Manage Courses: Change Start / End Dates <span>(course)</span></li><li>Users: See the user management tool <span>(organization)</span></li><li>Manage Courses: Create course offerings and templates <span>(organization)</span></li><li>Security: Manage roles <span>(organization)</span></li></ul></div></div></details>
+</article>
+<article id="dean">
+<h3>Dean</h3>
+<p class="level">Course level, plus Analytics Builder at the organization level</p>
+<p>A Dean has the same course permissions as a Chair: build content, create and grade assignments and quizzes, lead discussions, enter and release final grades, post announcements, manage groups, and set accommodations, along with student progress and engagement. The role cannot enroll people or change course names or dates. At the organization level, a Dean can use Analytics Builder but cannot manage user accounts, courses, or system settings.</p>
+<details><summary>Permissions behind this summary<span class="sr"> for Dean</span></summary>
+<p>From the Dean permission export of December 17, 2026, plus changes logged since. Names are as they appear in Brightspace.</p>
+<div class="ev"><div><h4>Turned on</h4><ul><li>Content: Create and edit modules and topics <span>(course)</span></li><li>Assignments: Add/Edit folders <span>(course)</span></li><li>Assignments: Give Feedback <span>(course)</span></li><li>Quizzes: Create quizzes <span>(course)</span></li><li>Quizzes: Grade quiz attempts <span>(course)</span></li><li>Discussions: Add Forums And Topics <span>(course)</span></li><li>Discussions: Assess Topics <span>(course)</span></li><li>Grades: Modify grades <span>(course)</span></li><li>Grades: Release final grades <span>(course)</span></li><li>Announcements: Add News <span>(course)</span></li><li>Groups and Sections Management: Manage Groups <span>(course)</span></li><li>Classlist: Allows the user to view the Classlist tool <span>(course)</span></li><li>Class Progress: See user progress for all users <span>(course)</span></li><li>Accommodations: Add/Edit Accommodations <span>(course)</span></li><li>Insights: See Class Engagement <span>(course)</span></li><li>Analytics Builder: Can Use Analytics Builder <span>(organization)</span></li></ul></div><div><h4>Turned off</h4><ul><li>Users: Enroll &#x27;Learner&#x27; <span>(course)</span></li><li>Manage Courses: Change Offering Name <span>(course)</span></li><li>Manage Courses: Change Start / End Dates <span>(course)</span></li><li>Users: See the user management tool <span>(organization)</span></li><li>Manage Courses: Create course offerings and templates <span>(organization)</span></li><li>Security: Manage roles <span>(organization)</span></li></ul></div></div></details>
+</article>
+<article id="assessment-reviewer">
+<h3>Assessment Reviewer</h3>
+<p class="level">Course level, plus rubrics at the department level and Analytics Builder at the organization level</p>
+<p>An Assessment Reviewer can view course content, student submissions, quiz attempts and statistics, survey results, rubrics, the classlist, and student progress, and can export grades. In courses, the role cannot build content, create assignments or quizzes, give feedback, change grades, or post in discussions. It can change what students see after a quiz. At the department level, it can create and edit rubrics. At the organization level, it can use Analytics Builder but cannot manage users or settings.</p>
+<details><summary>Permissions behind this summary<span class="sr"> for Assessment Reviewer</span></summary>
+<p>From the Assessment Reviewer permission export of December 17, 2026, plus changes logged since. Names are as they appear in Brightspace.</p>
+<div class="ev"><div><h4>Turned on</h4><ul><li>Content: View course content <span>(course)</span></li><li>Assignments: View submitted files <span>(course)</span></li><li>Quizzes: View quiz attempts <span>(course)</span></li><li>Quizzes: View quiz statistics <span>(course)</span></li><li>Surveys: View survey results <span>(course)</span></li><li>Rubrics: See Rubrics <span>(course)</span></li><li>Classlist: Allows the user to view the Classlist tool <span>(course)</span></li><li>Class Progress: See user progress for all users <span>(course)</span></li><li>Grades: Export grades only <span>(course)</span></li><li>Quizzes: Create/Edit Submission Views <span>(course)</span></li><li>Rubrics: Create And Edit Rubrics <span>(department)</span></li><li>Analytics Builder: Can Use Analytics Builder <span>(organization)</span></li></ul></div><div><h4>Turned off</h4><ul><li>Content: Create and edit modules and topics <span>(course)</span></li><li>Assignments: Add/Edit folders <span>(course)</span></li><li>Quizzes: Create quizzes <span>(course)</span></li><li>Assignments: Give Feedback <span>(course)</span></li><li>Grades: Modify grades <span>(course)</span></li><li>Discussions: Compose New Message Threads <span>(course)</span></li><li>Rubrics: Create And Edit Rubrics <span>(course)</span></li><li>Users: See the user management tool <span>(organization)</span></li><li>Security: Manage roles <span>(organization)</span></li></ul></div></div></details>
+</article>
+<article id="course-reviewer">
+<h3>Course Reviewer</h3>
+<p class="level">Course level</p>
+<p>A Course Reviewer can view and download course content, and can see student submissions, quiz attempts, survey results, rubrics, and student progress. The role can also post in, approve, and score discussions. A Course Reviewer cannot open the gradebook or the classlist, build content, create assignments or quizzes, or give assignment feedback. It cannot manage user accounts or system settings at the organization level.</p>
+<details><summary>Permissions behind this summary<span class="sr"> for Course Reviewer</span></summary>
+<p>From the Course Reviewer permission export of June 24, 2026, plus changes logged since. Names are as they appear in Brightspace.</p>
+<div class="ev"><div><h4>Turned on</h4><ul><li>Content: View course content <span>(course)</span></li><li>Content: Compile and download content <span>(course)</span></li><li>Assignments: View submitted files <span>(course)</span></li><li>Quizzes: View quiz attempts <span>(course)</span></li><li>Surveys: View survey results <span>(course)</span></li><li>Rubrics: See Rubrics <span>(course)</span></li><li>Class Progress: See user progress for all users <span>(course)</span></li><li>Discussions: Compose New Message Threads <span>(course)</span></li><li>Discussions: Approve Messages <span>(course)</span></li><li>Discussions: Assess Topics <span>(course)</span></li></ul></div><div><h4>Turned off</h4><ul><li>Grades: See the grades tool <span>(course)</span></li><li>Classlist: Allows the user to view the Classlist tool <span>(course)</span></li><li>Content: Create and edit modules and topics <span>(course)</span></li><li>Assignments: Add/Edit folders <span>(course)</span></li><li>Quizzes: Create quizzes <span>(course)</span></li><li>Assignments: Give Feedback <span>(course)</span></li><li>Users: See the user management tool <span>(organization)</span></li><li>Security: Manage roles <span>(organization)</span></li></ul></div></div></details>
+</article>
+</section>
+<section aria-labelledby="student-and-support-roles">
+<h2 id="student-and-support-roles">Student and support roles</h2>
+<p class="lead">These roles learn in, support, or observe courses, or help with site-wide communication.</p>
+<article id="incomplete-student">
+<h3>Incomplete Student</h3>
+<p class="level">Course level, including past courses</p>
+<p>An Incomplete Student has student access and can still get into a course after it ends, to finish the work. The role can view content, submit assignments, take quizzes, post in discussions, see feedback, and open the Grades tool. It cannot see content that is not released, see other students’ submissions, or change anything in the course.</p>
+<details><summary>Permissions behind this summary<span class="sr"> for Incomplete Student</span></summary>
+<p>From the Incomplete Student permission export of June 24, 2026, plus changes logged since. Names are as they appear in Brightspace.</p>
+<div class="ev"><div><h4>Turned on</h4><ul><li>Content: View course content <span>(course)</span></li><li>Assignments: See and submit files to Dropbox <span>(course)</span></li><li>Quizzes: Take quizzes <span>(course)</span></li><li>Discussions: Compose New Message Threads <span>(course)</span></li><li>Grades: See the grades tool <span>(course)</span></li></ul></div><div><h4>Turned off</h4><ul><li>Content: View content that is not released <span>(course)</span></li><li>Assignments: View submitted files <span>(course)</span></li><li>Content: Create and edit modules and topics <span>(course)</span></li><li>Grades: Modify grades <span>(course)</span></li></ul></div></div></details>
+</article>
+<article id="notetaker">
+<h3>Notetaker</h3>
+<p class="level">Course level</p>
+<p>A Notetaker supports students as directed by the Abilities Office. The role can view released course content, read discussions, and send email. It cannot post in discussions, submit assignments, take quizzes, or open the classlist, student submissions, or grades.</p>
+<details><summary>Permissions behind this summary<span class="sr"> for Notetaker</span></summary>
+<p>From the Notetaker permission export of June 24, 2026, plus changes logged since. Names are as they appear in Brightspace.</p>
+<div class="ev"><div><h4>Turned on</h4><ul><li>Content: View course content <span>(course)</span></li><li>Quizzes: See the quizzing tool <span>(course)</span></li><li>Discussions: Access to Discussions <span>(course)</span></li><li>Email: Access email <span>(course)</span></li></ul></div><div><h4>Turned off</h4><ul><li>Classlist: Allows the user to view the Classlist tool <span>(course)</span></li><li>Grades: See the grades tool <span>(course)</span></li><li>Assignments: View submitted files <span>(course)</span></li><li>Assignments: See and submit files to Dropbox <span>(course)</span></li><li>Quizzes: Take quizzes <span>(course)</span></li><li>Content: Create and edit modules and topics <span>(course)</span></li><li>Discussions: Compose New Message Threads <span>(course)</span></li><li>Discussions: Reply to Discussion Post <span>(course)</span></li><li>Content: View content that is not released <span>(course)</span></li><li>Grades: Modify grades <span>(course)</span></li></ul></div></div></details>
+</article>
+<article id="embedded-tutor">
+<h3>Embedded Tutor</h3>
+<p class="level">Course level</p>
+<p>An Embedded Tutor can view released course content, read discussions, and send email in the course. The role cannot post in discussions, submit assignments, take quizzes, or open the classlist, student submissions, or grades.</p>
+<details><summary>Permissions behind this summary<span class="sr"> for Embedded Tutor</span></summary>
+<p>From the Embedded Tutor permission export of June 24, 2026, plus changes logged since. Names are as they appear in Brightspace.</p>
+<div class="ev"><div><h4>Turned on</h4><ul><li>Content: View course content <span>(course)</span></li><li>Quizzes: See the quizzing tool <span>(course)</span></li><li>Discussions: Access to Discussions <span>(course)</span></li><li>Email: Access email <span>(course)</span></li></ul></div><div><h4>Turned off</h4><ul><li>Classlist: Allows the user to view the Classlist tool <span>(course)</span></li><li>Grades: See the grades tool <span>(course)</span></li><li>Assignments: View submitted files <span>(course)</span></li><li>Assignments: See and submit files to Dropbox <span>(course)</span></li><li>Quizzes: Take quizzes <span>(course)</span></li><li>Content: Create and edit modules and topics <span>(course)</span></li><li>Discussions: Compose New Message Threads <span>(course)</span></li><li>Discussions: Reply to Discussion Post <span>(course)</span></li><li>Content: View content that is not released <span>(course)</span></li><li>Grades: Modify grades <span>(course)</span></li></ul></div></div></details>
+</article>
+<article id="observing-learners">
+<h3>Observing Learners</h3>
+<p class="level">Course level</p>
+<p>This role can view released course content, read and post in discussions, and send email. It cannot submit assignments, take quizzes, or open the classlist, student submissions, or grades.</p>
+<details><summary>Permissions behind this summary<span class="sr"> for Observing Learners</span></summary>
+<p>From the Observing Learners permission export of June 24, 2026, plus changes logged since. Names are as they appear in Brightspace.</p>
+<div class="ev"><div><h4>Turned on</h4><ul><li>Content: View course content <span>(course)</span></li><li>Quizzes: See the quizzing tool <span>(course)</span></li><li>Discussions: Access to Discussions <span>(course)</span></li><li>Email: Access email <span>(course)</span></li><li>Discussions: Compose New Message Threads <span>(course)</span></li><li>Discussions: Reply to Discussion Post <span>(course)</span></li></ul></div><div><h4>Turned off</h4><ul><li>Classlist: Allows the user to view the Classlist tool <span>(course)</span></li><li>Grades: See the grades tool <span>(course)</span></li><li>Assignments: View submitted files <span>(course)</span></li><li>Assignments: See and submit files to Dropbox <span>(course)</span></li><li>Quizzes: Take quizzes <span>(course)</span></li><li>Content: Create and edit modules and topics <span>(course)</span></li><li>Content: View content that is not released <span>(course)</span></li><li>Grades: Modify grades <span>(course)</span></li></ul></div></div></details>
+</article>
+<article id="learning-assistant">
+<h3>Learning Assistant</h3>
+<p class="level">Course level</p>
+<p>A Learning Assistant can view course content, including content not yet released to students, and can see the classlist, post in discussions, post announcements, and send email. It can open assignments the way a student does. It can see quizzes but cannot take them. It cannot see student submissions, open grades, or edit content.</p>
+<details><summary>Permissions behind this summary<span class="sr"> for Learning Assistant</span></summary>
+<p>From the Learning Assistant permission export of June 24, 2026, plus changes logged since. Names are as they appear in Brightspace.</p>
+<div class="ev"><div><h4>Turned on</h4><ul><li>Content: View course content <span>(course)</span></li><li>Content: View content that is not released <span>(course)</span></li><li>Classlist: Allows the user to view the Classlist tool <span>(course)</span></li><li>Discussions: Compose New Message Threads <span>(course)</span></li><li>Announcements: Add News <span>(course)</span></li><li>Email: Access email <span>(course)</span></li><li>Assignments: See and submit files to Dropbox <span>(course)</span></li><li>Quizzes: See the quizzing tool <span>(course)</span></li></ul></div><div><h4>Turned off</h4><ul><li>Quizzes: Take quizzes <span>(course)</span></li><li>Assignments: View submitted files <span>(course)</span></li><li>Grades: See the grades tool <span>(course)</span></li><li>Content: Create and edit modules and topics <span>(course)</span></li><li>Grades: Modify grades <span>(course)</span></li></ul></div></div></details>
+</article>
+<article id="supplemental-instruction-tutor">
+<h3>Supplemental Instruction Tutor</h3>
+<p class="level">Not yet documented</p>
+<p>We do not have a permission record for this role yet, so we cannot say what it can and cannot do. Email CTLI before you request it.</p>
+</article>
+<article id="student-worker">
+<h3>Student Worker</h3>
+<p class="level">Organization level</p>
+<p>A Student Worker helps with organization-wide communication. At the organization level, the role can post announcements and add calendar events. In courses, it can see announcements and the calendar only as a viewer. It cannot open course content, assignments, quizzes, discussions, the classlist, or grades, and it cannot use Brightspace email or manage user accounts.</p>
+<details><summary>Permissions behind this summary<span class="sr"> for Student Worker</span></summary>
+<p>From the Student Worker permission export of June 24, 2026, plus changes logged since. Names are as they appear in Brightspace.</p>
+<div class="ev"><div><h4>Turned on</h4><ul><li>Announcements: Add News <span>(organization)</span></li><li>Calendar: Add/edit/delete org Unit events <span>(organization)</span></li><li>Announcements: Has access to news <span>(course)</span></li><li>Calendar: Access the schedule tool <span>(course)</span></li></ul></div><div><h4>Turned off</h4><ul><li>Announcements: Add News <span>(course)</span></li><li>Calendar: Add/edit/delete org Unit events <span>(course)</span></li><li>Content: View course content <span>(course)</span></li><li>Assignments: See and submit files to Dropbox <span>(course)</span></li><li>Assignments: View submitted files <span>(course)</span></li><li>Quizzes: See the quizzing tool <span>(course)</span></li><li>Discussions: Access to Discussions <span>(course)</span></li><li>Classlist: Allows the user to view the Classlist tool <span>(course)</span></li><li>Grades: See the grades tool <span>(course)</span></li><li>Email: Access email <span>(organization)</span></li><li>Email: Access email <span>(course)</span></li><li>Users: See the user management tool <span>(organization)</span></li><li>Grades: Modify grades <span>(course)</span></li></ul></div></div></details>
+</article>
+<article id="read-only">
+<h3>Read Only</h3>
+<p class="level">Course level</p>
+<p>A Read Only user can view and download released course content, read discussions, and open the Grades tool. In courses, the role cannot post in discussions, submit assignments, take quizzes, send email, or open the classlist or student submissions. It cannot change anything in a course.</p>
+<details><summary>Permissions behind this summary<span class="sr"> for Read Only</span></summary>
+<p>From the Read Only permission export of June 24, 2026, plus changes logged since. Names are as they appear in Brightspace.</p>
+<div class="ev"><div><h4>Turned on</h4><ul><li>Content: View course content <span>(course)</span></li><li>Content: Compile and download content <span>(course)</span></li><li>Discussions: Access to Discussions <span>(course)</span></li><li>Grades: See the grades tool <span>(course)</span></li></ul></div><div><h4>Turned off</h4><ul><li>Content: View content that is not released <span>(course)</span></li><li>Discussions: Compose New Message Threads <span>(course)</span></li><li>Discussions: Reply to Discussion Post <span>(course)</span></li><li>Assignments: See and submit files to Dropbox <span>(course)</span></li><li>Quizzes: Take quizzes <span>(course)</span></li><li>Email: Access email <span>(course)</span></li><li>Classlist: Allows the user to view the Classlist tool <span>(course)</span></li><li>Assignments: View submitted files <span>(course)</span></li><li>Content: Create and edit modules and topics <span>(course)</span></li><li>Grades: Modify grades <span>(course)</span></li></ul></div></div></details>
+</article>
+</section>
+</main>
+<footer>
+  <p>Based on Brightspace permission records through December 26, 2026. Permissions can change.</p>
+  <p>Questions? Email <a href="mailto:elearning@csu.edu">elearning@csu.edu</a>. Chicago State University, Center for Teaching, Learning and Innovation.</p>
+</footer>
+</body>
+</html>
